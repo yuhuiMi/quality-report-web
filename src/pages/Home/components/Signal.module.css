@@ -1,0 +1,14 @@
+.content {
+    height: 100%;
+    padding: 0 1.8em;
+    line-height: 2em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+@media screen and (max-width: 1366px) {
+    .content>div {
+        line-height: 1.2em;
+    }
+}

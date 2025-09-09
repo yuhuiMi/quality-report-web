@@ -1,0 +1,152 @@
+.container {
+    width: 100%;
+}
+
+.search-btn {
+    display: inline-block;
+    cursor: pointer;
+    color: #fff;
+    padding: 0 5px 0 25px;
+    background: url(../asset/images/icon_btn_search.png) 5px center no-repeat;
+    line-height: 28px;
+    border: 1px solid #28c6de;
+    border-radius: 3px;
+}
+
+.export-btn {
+    display: inline-block;
+    cursor: pointer;
+    padding: 0 5px 0 25px;
+    color: #fff;
+    margin-top: 20px;
+    line-height: 28px;
+    border: 1px solid #28c6de;
+    border-radius: 3px;
+    background: url(../asset/images/export.png) 5px center no-repeat;
+    margin-left: 12px;
+}
+
+.table-wrap {
+    margin-top: 20px;
+}
+
+.fault-header {
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.fault-summary {
+    color: #ffcc00;
+    font-style: italic;
+    display: inline;
+    float: right;
+    margin-top: 20px;
+}
+
+.not-found {
+    font-size: 108px;
+    display: flex;
+    color: white;
+    margin-top: 200px;
+    justify-content: center;
+}
+
+.data-panel-wrap {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+
+.data-panel-title {
+    font-size: larger;
+    color: #28c6de;
+    font-weight: bold;
+    line-height: 2em;
+}
+
+.data-panel-item {
+    margin-left: 20px;
+    border-radius: 3px;
+    border: solid 1px #28c6de;
+    margin-top: 20px;
+    color: #fff;
+    padding: 8px;
+}
+
+.data-span-item {
+    display: inline-block;
+    color: #c9dc0f;
+    margin-right: 40px;
+    line-height: 2em;
+}
+
+.data-span-item > span {
+    color: #FFFFFF;
+}
+
+.data-content-wrap {
+    font-size: 14px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.data-content-param {
+    margin-top: 10px;
+    line-height: 2em;
+    margin-right: 20px;
+}
+
+.data-content-param-title {
+    font-weight: bold;
+    font-size: larger;
+}
+
+.data-content-value-span {
+    color: white;
+}
+
+.data-content-param > ul > li {
+    list-style: none;
+}
+
+.data-list-icon{
+    width: 16px;
+    height: 16px;
+    margin-right: 8px;
+    margin-left: -8px;
+    vertical-align: middle;
+    line-height: 16px;
+}
+
+.data-panel-h2 {
+    color: #FFFFFF;
+    margin: 20px 0 0 20px
+}
+
+.data-panel-divider {
+    margin: 40px 20px 20px 20px;
+    border: dashed 1px rgba(128, 128, 128, 0.8);
+}
+
+.data-content-param > ul > li {
+    color: #c9dc0f;
+}
+
+.data-highcharts-wrap {
+    margin: 20px;
+    width: calc(100% - 40px);
+}
+
+.data-add-btn{
+    display: inline-block;
+    cursor: pointer;
+    margin: 20px auto 0 20px;
+    color: #fff;
+    padding: 0 5px 0 25px;
+    background: url(../asset/images/icon_btn_add.png) 5px center no-repeat;
+    line-height: 28px;
+    border: 1px solid #28c6de;
+    border-radius: 3px;
+}

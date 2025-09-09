@@ -1,0 +1,38 @@
+.exception-type {
+    margin-right: 20px;
+    margin-top: 20px;
+    display: inline-block;
+    position: relative;
+}
+
+.exception-drop-down-label {
+    cursor: pointer;
+    color: #fff;
+    border: 1px solid #28c6de;
+    border-radius: 3px;
+    padding: 4px;
+    background: transparent;
+}
+
+.exception-drop-down {
+    position: absolute;
+    background: url("../../asset/images/bg_tree.png") repeat;
+    color: #fff;
+    min-width: 165px;
+    border: 1px solid #28c6de;
+    border-radius: 3px;
+    max-height: 600px;
+    overflow-y: auto;
+    z-index: 999;
+}
+
+.exception-drop-down-item {
+    cursor: pointer;
+    padding: 0 8px 0 8px;
+    height: 24px;
+    line-height: 24px;
+}
+
+.exception-drop-down-item:hover {
+    background-color: #28c6de !important;
+}

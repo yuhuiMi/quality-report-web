@@ -1,0 +1,21 @@
+.filterGroup {
+    display: flex;
+    margin-bottom: 15px;
+    flex-flow: row wrap;
+    gap: 15px;
+    align-items: center;
+}
+
+.group {
+    width: 100px;
+}
+
+.tree {
+    width: 100px;
+}
+
+.table {
+    width: 100%;
+    height: calc(100% - 56px);
+    overflow: hidden;
+}

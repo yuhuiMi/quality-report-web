@@ -1,0 +1,113 @@
+.node-modal-container {
+    width: 600px !important;
+}
+
+.node-modal-container .ant-modal {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.node-modal-container .ant-modal-header {
+    background: #0e515a;
+    border-bottom: none;
+    position: relative;
+    height: 60px;
+}
+
+.node-modal-container .ant-modal-title {
+    color: #ff9900;
+    font-weight: bold;
+}
+
+.node-modal-container .subtitle {
+    color: #ffcc00;
+    font-style: italic;
+    position: absolute;
+    top: 36px;
+    right: 8px;
+}
+
+.node-modal-container .ant-modal-close-x {
+    color: #ffffff;
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    top: -8px;
+    right: 8px;
+}
+
+.node-modal-container .ant-modal-body {
+    color: #ffffff;
+    margin-bottom: -40px;
+    background: linear-gradient(#113631, #184650, #0b2d33);
+}
+
+.node-modal-container .ant-input-group-addon {
+    position: relative;
+    padding: 0 11px;
+    color: #ffffff;
+    font-weight: normal;
+    font-size: 14px;
+    line-height: 1;
+    text-align: right;
+    width: 80px;
+    background-color: transparent;
+    border: none;
+    -webkit-transition: all 0.3s;
+    transition: all 0.3s;
+}
+
+.node-modal-container .ant-input-group > .ant-input:last-child, .ant-input-group-addon:last-child {
+    border-top-left-radius: 3px;
+    border-bottom-left-radius: 3px;
+}
+
+.node-modal-container .node-input {
+    margin-bottom: 12px;
+}
+
+.node-modal-container .node-transfer-before {
+    vertical-align: top;
+}
+
+.node-modal-container .node-transfer {
+    display: inline;
+    margin-left: 10px;
+}
+
+.node-modal-container .node-transfer-item {
+    color: #ffffff;
+}
+
+.node-modal-container .transfer-title {
+    color: #ff9900;
+}
+
+.node-modal-container .ant-transfer-list-header {
+    color: #fff;
+    background: #0e515a;
+    border-bottom: 1px solid #209caf;
+}
+
+.node-modal-container .ant-transfer-list {
+    border: 1px solid #209caf;
+}
+
+.node-modal-container .ant-transfer-list-search-action .anticon {
+    color: #ffffff;
+}
+
+.node-modal-container .ant-transfer-list-content-item:not(.ant-transfer-list-content-item-disabled):hover {
+    background-color: #209caf
+}
+
+.node-modal-container .ant-empty-description {
+    color: #cccccc;
+}
+
+.node-modal-container .ant-modal-footer {
+    background-color: #0e515a;
+    border-top: none;
+}

@@ -1,0 +1,80 @@
+.select-tree-select {
+    margin: 20px 60px 0 20px;
+    width: 260px;
+    border-radius: 3px;
+    color: #fff;
+    background: none;
+    border: 1px solid #28c6de;
+    cursor: pointer;
+}
+
+.rc-tree-select-selection {
+    border-radius: 0;
+    background: transparent;
+    border: none;
+}
+
+.rc-tree-select-open .rc-tree-select-arrow:after {
+    border-color: transparent transparent #ffffff transparent;
+    border-width: 0 6px 8px 6px;
+}
+
+.rc-tree-select-arrow:after {
+    border-color: #ffffff transparent transparent transparent;
+    border-width: 8px 6px 0 6px;
+}
+
+.rc-tree-select-dropdown {
+    max-height: 350px;
+    color: #FFFFFF;
+    border: 1px solid #28c6de;
+    background: url("../../asset/images/bg_tree.png") repeat;
+    overflow-y: auto;
+    box-shadow: none;
+    border-radius: 3px;
+}
+
+.rc-tree-select-tree-node-selected {
+    background-color: #28c6de;
+    border: 1px #28c6de solid;
+}
+
+.rc-tree-select-search__field {
+    border-radius: 0 !important;
+    color: #000000;
+}
+
+.rc-tree-select-dropdown-search .rc-tree-select-search__field {
+    padding: 4px;
+    width: 100%;
+    box-sizing: border-box;
+    border: 1px solid #d9d9d9;
+    outline: none;
+    height: 24px
+}
+
+.rc-tree-select-tree-title {
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.rc-tree-select-tree li.filter-node > .rc-tree-select-tree-node-content-wrapper > .rc-tree-select-tree-title {
+    color: #a60000;
+}
+
+.rc-tree-select-tree-title:hover {
+    color: #dc5d03 !important;
+    text-decoration: underline #dc5d03;
+}
+
+.rc-tree-select-dropdown-search .rc-tree-select-search__field__placeholder {
+    top: 2px;
+}
+
+.rc-tree-select-tree {
+    margin: 0;
+    padding: 5px;
+    max-height: 200px;
+    overflow-y: auto;
+}
+

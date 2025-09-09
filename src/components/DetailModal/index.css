@@ -1,0 +1,128 @@
+.detail-modal-container {
+    min-width: 1080px;
+}
+
+.detail-modal-container .ant-modal {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.detail-modal-container .ant-modal-header {
+    background: #0e515a;
+    border-bottom: none;
+    position: relative;
+    height: 60px;
+}
+
+.detail-modal-container .ant-modal-title {
+    color: #ff9900;
+    font-weight: bold;
+}
+
+.detail-modal-container .subtitle {
+    color: #ffcc00;
+    font-style: italic;
+    position: absolute;
+    top: 36px;
+    right: 8px;
+}
+
+.detail-modal-container .ant-modal-close-x {
+    color: #ffffff;
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    top: -8px;
+    right: 8px;
+}
+
+.detail-modal-container .ant-modal-body {
+    color: #ffffff;
+    padding-top: 12px;
+    background: linear-gradient(#113631, #184650, #0b2d33);
+}
+
+.wtg-content {
+    /*padding-top: 8px;*/
+    border-bottom: 2px solid #195962;
+}
+
+.wtg-name {
+    display: inline-block;
+    width: 120px;
+    vertical-align: middle;
+    color: #ffffff;
+}
+
+.wtg-chart {
+    display: inline-block;
+    vertical-align: middle;
+    padding-top: 24px;
+    height: 80px;
+    line-height: 80px;
+    width: calc(100% - 280px);
+}
+
+.wtg-exception {
+    display: inline-block;
+    vertical-align: middle;
+    width: 80px;
+    text-align: center;
+}
+
+.wtg-rate {
+    display: inline-block;
+    vertical-align: middle;
+    text-align: center;
+    width: 80px;
+}
+
+.footer {
+    color: #ffcc00;
+    margin: 20px 20px 0 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+.highcharts-container {
+    overflow: visible !important;
+}
+
+.highcharts-root {
+    overflow: visible !important;
+}
+
+@media (max-height: 800px) {
+    .wtg-chart {
+        display: inline-block;
+        vertical-align: middle;
+        padding-top: 14px;
+        overflow: hidden;
+        height: 60px;
+        line-height: 60px;
+        width: calc(100% - 280px);
+    }
+}
+
+@media (max-width: 1920px) {
+    .detail-modal-container .ant-modal-content {
+        width: 1400px;
+    }
+}
+
+@media (max-width: 1400px) {
+    .detail-modal-container .ant-modal-content {
+        width: 1200px;
+    }
+}
+
+@media (max-width: 1200px) {
+    .detail-modal-container .ant-modal-content {
+        width: 1000px;
+        margin: auto;
+    }
+}
+
+

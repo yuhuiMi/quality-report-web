@@ -1,0 +1,38 @@
+{
+    "app": "envision",
+    "pageConfig": {
+        "exposePageIds": [
+            "home"
+        ],
+        "home": {
+            "timerInterval": 3600000,
+            "colors": [
+                {
+                    "color": "#1BA66B",
+                    "range": [
+                        85,
+                        100
+                    ]
+                },
+                {
+                    "color": "#8FCC4D",
+                    "range": [
+                        75,
+                        85
+                    ]
+                },
+                {
+                    "color": "#FFCC00",
+                    "range": [
+                        0,
+                        75
+                    ]
+                }
+            ]
+        }
+    },
+    "map": {
+        "options": {},
+        "geo": {}
+    }
+}

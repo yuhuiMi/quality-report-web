@@ -1,0 +1,38 @@
+.container {
+    position: relative;
+}
+
+.input {
+    border-radius: 3px;
+    color: #fff;
+    height: 30px;
+    line-height: 30px;
+    padding: 0 22px 0 5px;
+    border: 1px solid #28c6de;
+    cursor: pointer;
+    white-space: nowrap;
+    background: url(../../asset/images/arrow_down.png) right center no-repeat;
+}
+
+.tree {
+    position: absolute;
+    background-color: rgba(3, 53, 78, 0.8);
+    color: #fff;
+    border: 1px solid #28c6de;
+    border-radius: 3px;
+    max-height: 300px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 5px 10px 5px 5px;
+    z-index: 999;
+}
+
+.container :global(.rc-tree) li :global(.rc-tree-node-content-wrapper) {
+    display: inline;
+}
+
+.container :global(.rc-tree-node-selected) {
+    background: #28c6de;
+    border: none;
+    font-weight: bold;
+}

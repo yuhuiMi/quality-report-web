@@ -1,0 +1,112 @@
+.container {
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.container *[class^="ant"] {
+    box-sizing: border-box;
+}
+
+.header {
+    background-color: #000;
+    font-size: 15px;
+    height: 0;
+    transition: height 0.2s linear;
+}
+
+.header_show {
+    composes: header;
+    height: 56px;
+}
+
+.header_hide {
+    composes: header;
+    height: 0;
+}
+
+.content {
+    position: relative;
+    width: auto;
+    height: calc(100% - 56px);
+    background: #023750 url(../../asset/images/bg_body.svg) no-repeat fixed center;
+    background-size: cover;
+}
+
+.content_full {
+    composes: content;
+    height: 100%;
+}
+
+.content.box, .content_full.box{
+    box-sizing: content-box;
+}
+
+.sider {
+    position: relative;
+    background: url(../../asset/images/menu_top_shadow.png) no-repeat center top, url(../../asset/images/menu_bottom_shadow.png) no-repeat center bottom, #001529;
+}
+
+.sider__button {
+    position: absolute;
+    right: -10px;
+    top: calc(50% - 30px);
+    /**大于右侧loading z-index?*/
+    z-index: 2;
+    background-color: #47E9EE;
+    background-image: url(../../asset/images/arrow_left.png);
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    border-radius: 0 100% 100% 0;
+    width: 10px;
+    height: 60px;
+}
+
+.sider__button_full {
+    composes: sider__button;
+    background-image: url(../../asset/images/arrow_right.png);
+}
+
+.sider__logo {
+    height: 56px;
+    background-repeat: no-repeat;
+}
+
+.sider__menu__item {
+    background: url(../../asset/images/menu_level1_septal_line.png) no-repeat center bottom;
+}
+
+.sider__menu__item a span {
+    margin-left: 1em;
+}
+
+.sider__icon {
+    margin-right: 8px;
+}
+
+.sider__clock {
+    color: #fff;
+    text-align: center;
+    background: url(../../asset/images/clock.png) no-repeat 12px 50%, url(../../asset/images/menu_level1_septal_line.png) no-repeat center bottom;
+    padding: 2px 0 2px 18px;
+}
+
+.sider__title {
+    color: #fff;
+    font-size: 16px;
+    height: 60px;
+    line-height: 60px;
+    padding-left: 37px;
+    text-align: center;
+    background: url(../../asset/images/menu_title.png) no-repeat 20px 50%, url(../../asset/images/menu_level1_septal_line.png) no-repeat center bottom;
+}
+
+.sider__border {
+    position: absolute;
+    height: 100%;
+    width: 2px;
+    right: 0;
+    top: 0;
+    background: url(../../asset/images/long_light_line.png) no-repeat right center;
+}

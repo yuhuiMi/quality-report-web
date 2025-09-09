@@ -1,0 +1,55 @@
+.group-drop-down-wrap {
+    margin-right: 20px;
+    margin-top: 20px;
+    display: inline-block;
+    position: relative;
+}
+
+.group-drop-down-label {
+    cursor: pointer;
+    color: #fff;
+    border: 1px solid #28c6de;
+    border-radius: 3px;
+    padding: 4px;
+    background: transparent;
+}
+
+.group-drop-down {
+    position: absolute;
+    background: url("../../asset/images/bg_tree.png") repeat;
+    color: #fff;
+    border: 1px solid #28c6de;
+    border-radius: 3px;
+    max-height: 600px;
+    overflow-y: auto;
+    z-index: 999;
+}
+
+.group-drop-down-item {
+    color: #fff;
+    padding-bottom: 4px;
+}
+
+.group-drop-down-title {
+    display: block;
+    background: #041e22;
+    text-align: left;
+    padding: 2px;
+    font-weight: 700
+}
+
+.group-item {
+    line-height: 30px;
+    height: 30px;
+}
+
+.group-drop-down-item-input {
+    margin-top: 4px;
+}
+
+input[type='radio'], input[type='checkbox'] {
+    margin-right: 8px;
+    vertical-align: middle;
+    margin-bottom: 3px;
+    margin-left: 8px;
+}
