@@ -50,10 +50,17 @@ export const homeSlice = createSlice({
     }
 })
 
-export const fetchViewData = new ApiThunkFactory('home/fetchViewData', async (alias) => {
-    const URL_AREA_DATA = `dashboard/view${alias ? ('?regionAlias=' + alias) : ''}`
-    const URL_SIGNAL_DATA = `dashboard/signal${alias ? ('?regionAlias=' + alias) : ''}`
-    const URL_STATISTIC_DATA = `dashboard/dqTotal${alias ? ('?regionAlias=' + alias) : ''}`
+export const fetchViewData = new ApiThunkFactory('home/fetchViewData', async ({ alias, showSite }) => {
+    const buildQueryString = (baseAlias, showSite) => {
+        const params = []
+        if (baseAlias) params.push(`regionAlias=${baseAlias}`)
+        if (showSite !== undefined) params.push(`showSite=${showSite}`)
+        return params.length > 0 ? '?' + params.join('&') : ''
+    }
+    
+    const URL_AREA_DATA = `dashboard/view${buildQueryString(alias, showSite)}`
+    const URL_SIGNAL_DATA = `dashboard/signal${buildQueryString(alias)}`
+    const URL_STATISTIC_DATA = `dashboard/dqTotal${buildQueryString(alias)}`
     return Promise.all([
         apiGet(URL_AREA_DATA).then(res => extractResData(URL_AREA_DATA, res)),
         apiGet(URL_SIGNAL_DATA).then(res => extractResData(URL_SIGNAL_DATA, res)),
@@ -72,6 +79,10 @@ export const currentAliasSelector = state => {
         return currentAlias
     }
     return null
+}
+
+export const showSiteSelector = state => {
+    return state.common.config?.pageConfig?.home?.showSite || false
 }
 
 export const { updateCurrentAlias, updateMapReady } = homeSlice.actions

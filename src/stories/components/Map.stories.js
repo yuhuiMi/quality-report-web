@@ -1,7 +1,7 @@
 import React, { useEffect } from 'react'
 import Map from '../../pages/Home/components/Map'
 import { withFullScreenContainer, withProvider, withCommonState } from '../decorators'
-import { currentAliasSelector, fetchViewData } from '../../redux/slices/homeSlice'
+import { currentAliasSelector, fetchViewData, showSiteSelector } from '../../redux/slices/homeSlice'
 import { useDispatch, useSelector } from 'react-redux'
 
 export default {
@@ -21,13 +21,14 @@ export default {
 const Template = (args) => {
     const dispatch = useDispatch()
     const currentAlias = useSelector(currentAliasSelector)
+    const showSite = useSelector(showSiteSelector)
     useEffect(() => {
-        dispatch(fetchViewData(currentAlias))
+        dispatch(fetchViewData({ alias: currentAlias, showSite: showSite }))
         const id = setInterval(() => {
-            dispatch(fetchViewData(currentAlias))
+            dispatch(fetchViewData({ alias: currentAlias, showSite: showSite }))
         }, 4000)
         return () => clearInterval(id)
-    },[currentAlias])
+    },[currentAlias, showSite])
 
     return <Map {...args}></Map>
 }

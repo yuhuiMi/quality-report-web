@@ -1,7 +1,7 @@
 import React, { useEffect } from 'react'
 import { useDispatch, useSelector } from 'react-redux'
 import StarBg from '../../components/StarBg'
-import { currentAliasSelector, fetchViewData } from '../../redux/slices/homeSlice'
+import { currentAliasSelector, fetchViewData, showSiteSelector } from '../../redux/slices/homeSlice'
 import GaugeGroup from './components/GaugeGroup'
 import Map from './components/Map'
 import RankingGroup from './components/RankingGroup'
@@ -13,21 +13,22 @@ const Home = () => {
 
     const currentAlias = useSelector(currentAliasSelector)
     const timerInterval = useSelector(state => state.common.config? state.common.config.pageConfig.home.timerInterval: 3600000)
+    const showSite = useSelector(showSiteSelector)
     const dispatch = useDispatch()
 
     useEffect(() => {
-        dispatch(fetchViewData(currentAlias))
+        dispatch(fetchViewData({ alias: currentAlias, showSite: showSite }))
 
         if (timerInterval && timerInterval > 0) {
             const scheduleId = setInterval(() => {
-                dispatch(fetchViewData(currentAlias))
+                dispatch(fetchViewData({ alias: currentAlias, showSite: showSite }))
             }, timerInterval)
 
             return () => {
                 clearInterval(scheduleId)
             }
         }
-    }, [dispatch, currentAlias, timerInterval])
+    }, [dispatch, currentAlias, timerInterval, showSite])
 
     return <div className={styles.container}>
         <StarBg />

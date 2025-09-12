@@ -4,12 +4,13 @@ import { useDispatch, useSelector } from 'react-redux'
 import { GEO_KEY_CHINA, getGeoJson } from '../../../common/geoUtils'
 import { useEcharts, useOnWindowResizeLayout } from '../../../common/hooks'
 import { deviceTreeSelector } from '../../../redux/slices/deviceSlice'
-import { currentAliasSelector, updateCurrentAlias, updateMapReady } from '../../../redux/slices/homeSlice'
+import { currentAliasSelector, showSiteSelector, updateCurrentAlias, updateMapReady } from '../../../redux/slices/homeSlice'
 import styles from './Map.module.css'
 
 const Map = () => {
     const colorCfg = useSelector(state => state.common.config ? state.common.config.pageConfig.home.colors : null)
     const deviceTree = useSelector(deviceTreeSelector)
+    const showSite = useSelector(showSiteSelector)
     const viewDetail = useSelector(state => state.home.view.detail || [])
 
     // 坐标表，场站和区域柱状图坐标
@@ -76,6 +77,9 @@ const Map = () => {
                 }
             }
             if (newAlias) {
+                if (showSite) {
+                    return
+                }
                 dispatch(updateCurrentAlias(newAlias))
             } else {
                 console.warn('click on unmapped area', e)
